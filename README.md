@@ -9,8 +9,6 @@ Seminário apresentado na disciplina **MAT02034 — Métodos Bayesianos para An�
 ## Autoria do Projeto Original (Pet Apura — USP)
 
 - **Tutoria:** Prof. Manoel Galdino — Departamento de Ciência Política (**DCP / FFLCH-USP**)
-- **Colaboração:** Prof. Victor Fossaluza — Departamento de Estatística (**IME-USP**, especialista em inferência bayesiana)
-- **Equipe:** **12 estudantes de graduação da USP**, sendo **3 do curso de Estatística (IME-USP)** e **9 de Ciências Sociais (FFLCH-USP)** (PET Ciências Sociais / MEC)
 - **Repositório oficial (R, Stan e Python):** https://github.com/mgaldino/petapura
 - **Observatório ao vivo (2026):** https://petapura.eleicoes-pet.workers.dev/
 
